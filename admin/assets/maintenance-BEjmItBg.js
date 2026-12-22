@@ -1,0 +1,1 @@
+import{c as e,f as t}from"./http-6ucP7naW.js";var n=()=>e(`/admin/stats`),r=e=>t(`/admin/contest/start-at`,e),i=()=>t(`/admin/maintenance/settle-tips`);export{r as n,i as r,n as t};

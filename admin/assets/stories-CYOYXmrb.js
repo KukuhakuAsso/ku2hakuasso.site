@@ -1,0 +1,1 @@
+import{c as e,f as t}from"./http-6ucP7naW.js";var n=()=>e(`/admin/stories`),r=t=>e(`/admin/stories/${encodeURIComponent(String(t??``))}`),i=e=>t(`/admin/stories`,e);export{n,i as r,r as t};
